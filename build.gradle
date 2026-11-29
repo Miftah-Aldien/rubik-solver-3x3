@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'id.cubecipher.final3x3'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'id.cubecipher.final3x3'
+        minSdk 23
+        targetSdk 28
+        versionCode 2
+        versionName '2.0'
+    }
+}

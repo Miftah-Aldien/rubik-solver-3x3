@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0e121a"><title>Cube Cipher 3×3</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="logo"><span class="cubeMark">▦</span><div><b>CUBE CIPHER</b><small>3×3×3 CUBE STUDIO</small></div></div><span class="offline">● OFFLINE</span></header>
+<main>
+ <section class="viewer">
+  <div class="viewtop"><span>RUBIK'S CUBE <b>3×3</b></span><span id="moveCount">0 MOVES</span></div>
+  <div class="scene" id="scene"><div class="cube" id="cube">
+   <div class="face front" data-face="F"></div><div class="face back" data-face="B"></div>
+   <div class="face right" data-face="R"></div><div class="face left" data-face="L"></div>
+   <div class="face top" data-face="U"></div><div class="face bottom" data-face="D"></div>
+  </div></div>
+  <div class="gesture">GESER KUBUS UNTUK MELIHAT SISI LAIN • KETUK STIKER UNTUK EDIT WARNA</div>
+ </section>
+ <section class="panel">
+  <div class="sectionHead"><b>WARNA STIKER</b><span id="activeName">PUTIH</span></div>
+  <div class="palette" id="palette">
+   <button class="swatch selected" data-color="#f4f4f0" style="--c:#f4f4f0" aria-label="Putih"></button>
+   <button class="swatch" data-color="#d93636" style="--c:#d93636" aria-label="Merah"></button>
+   <button class="swatch" data-color="#ff8c22" style="--c:#ff8c22" aria-label="Oranye"></button>
+   <button class="swatch" data-color="#ffd52a" style="--c:#ffd52a" aria-label="Kuning"></button>
+   <button class="swatch" data-color="#21a65b" style="--c:#21a65b" aria-label="Hijau"></button>
+   <button class="swatch" data-color="#2677dc" style="--c:#2677dc" aria-label="Biru"></button>
+   <button class="swatch erase" data-color="#252b36" aria-label="Kosong">×</button>
+  </div>
+  <div class="sectionHead moveTitle"><b>GERAKAN RUBIK</b><span>TEKAN UNTUK MEMUTAR SISI</span></div>
+  <div class="moves" id="moves">
+   <button data-move="U">U</button><button data-move="U'">U′</button><button data-move="D">D</button><button data-move="D'">D′</button>
+   <button data-move="L">L</button><button data-move="L'">L′</button><button data-move="R">R</button><button data-move="R'">R′</button>
+   <button data-move="F">F</button><button data-move="F'">F′</button><button data-move="B">B</button><button data-move="B'">B′</button>
+  </div>
+  <div class="tools">
+   <button id="scramble" class="primary">⤨ Acak</button><button id="solve" class="primary solve">✦ Selesaikan</button>
+   <button id="reset">Reset</button>
+  </div>
+  <div class="history">
+   <button id="undo">↶ Sebelumnya</button><button id="redo">Berikutnya ↷</button>
+  </div>
+  <div class="playback">
+   <div class="sectionHead"><b>LANGKAH PENYELESAIAN</b><span id="stepLabel">BELUM ADA</span></div>
+   <div id="algorithm" class="algorithm">Belum ada algoritma</div>
+   <div class="history"><button id="stepBack">◀ Langkah</button><button id="play">▶ Putar</button><button id="stepNext">Langkah ▶</button></div>
+   <label class="speed">Kecepatan animasi <input id="speed" type="range" min="120" max="900" value="420"><span id="speedLabel">420 ms</span></label>
+  </div>
+  <div id="status" role="status">Kubus siap. Gunakan tombol gerakan atau edit warna stiker.</div>
+ </section>
+</main>
+<footer>Cube Cipher 3×3 • Aplikasi mandiri • Tidak memerlukan kamera atau internet</footer>
+<script src="cube.js"></script><script src="solve.js"></script><script src="app.js"></script>
+</body></html>

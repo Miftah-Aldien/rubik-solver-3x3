@@ -1,0 +1,1 @@
+This project is an independent implementation. cubejs is fetched during the GitHub Actions build from npm package cubejs@1.3.2 and is MIT licensed. See https://github.com/ldez/cubejs for license text.
